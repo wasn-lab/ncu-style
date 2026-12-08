@@ -989,6 +989,7 @@ FUNCTION {techreport}
   format.tr.number output.nonnull
   institution "institution" output.check
   address output
+  howpublished output
   format.date "year" output.check
   format.url output
   new.block
