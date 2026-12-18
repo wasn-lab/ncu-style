@@ -77,16 +77,24 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % Code listing style
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{framed}
 \usepackage{newfloat}
 \usepackage{xcolor}
 \usepackage{upquote}
 \DeclareFloatingEnvironment[name=Code, placement=tbp, fileext=lol]{codeblock}
 
-\definecolor{pygkeyword}{HTML}{007020}
-\definecolor{pygstring}{HTML}{4070A0}
-\definecolor{pygcomment}{HTML}{60A0B0}
-\definecolor{pygname}{HTML}{06287E}
-\definecolor{pyglineno}{RGB}{128,128,128}
+% \definecolor{pygkeyword}{HTML}{007020}
+% \definecolor{pygstring}{HTML}{4070A0}
+% \definecolor{pygcomment}{HTML}{60A0B0}
+% \definecolor{pygname}{HTML}{06287E}
+% \definecolor{pyglineno}{RGB}{128,128,128}
+
+\definecolor{pygkeyword}{rgb}{0.35, 0.35, 0.75}
+\definecolor{pygcomment}{rgb}{0.25, 0.5, 0.5}
+\definecolor{pygstring}{HTML}{A0522D}
+\definecolor{pygname}{rgb}{0, 0, 0}
+\definecolor{pyglineno}{RGB}{128, 128, 128}
+\definecolor{shadecolor}{rgb}{0.94,0.97,1.0}
 
 \lstdefinestyle{pycode}{
     language=Python,
@@ -104,17 +112,35 @@
     showstringspaces=false, upquote=true,
     columns=fullflexible, keepspaces=true,
     tabsize=4,
+    frame=tb,
+    framerule=0.5pt,
+    framexleftmargin=10pt,
 }
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % Up/down markers
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\definecolor{goodgreen}{HTML}{009000}
-\definecolor{badred}{HTML}{ea4335}
-\newcommand{\better}[1]{\textcolor{goodgreen}{$\uparrow\,$#1}}
-\newcommand{\worse}[1]{\textcolor{badred}{$\downarrow\,$#1}}
-\newcommand{\betterinv}[1]{\textcolor{goodgreen}{$\downarrow\,$#1}}
-\newcommand{\worseinv}[1]{\textcolor{badred}{$\uparrow\,$#1}}
+\definecolor{darkred}{HTML}{b92622}
+\definecolor{midnightblue}{HTML}{005c7f}
+\definecolor{limegreen}{HTML}{97c65a}
+\definecolor{salmon}{HTML}{f1958d}
+\definecolor{darkcyan}{HTML}{008B8B}
+\definecolor{darkgrey}{rgb}{0.53,0.53,0.53}
+\definecolor{mygrey}{rgb}{0.9,0.9,0.9}
+\definecolor{aliceblue}{rgb}{0.94, 0.97, 1.0}
+\definecolor{cvprblue}{rgb}{0.21,0.49,0.74}
+\definecolor{hblue}{rgb}{0.0,0.0,1}
+
+\newcommand{\white}[1]{\textcolor{white}{#1}}
+\newcommand{\darkred}[1]{\textcolor{darkred}{#1}}
+\newcommand{\midnightblue}[1]{\textcolor{midnightblue}{#1}}
+\newcommand{\xl}[1]{\textcolor{cyan}{\textbf{XL:} #1}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Figures
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{tikz}
+\usetikzlibrary{backgrounds, calc, matrix, positioning, arrows.meta, shapes.geometric}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % Math shorthands
